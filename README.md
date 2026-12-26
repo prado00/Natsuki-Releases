@@ -1,9 +1,9 @@
-# Natsuki AI 0.10.0 · Windows x64
+# Natsuki AI 0.11.0 · Windows x64
 
-[Скачать установщик](https://raw.githubusercontent.com/prado00/Natsuki-Releases/main/Natsuki-0.10.0-Setup.exe)
+[Скачать установщик](https://raw.githubusercontent.com/prado00/Natsuki-Releases/main/Natsuki-0.11.0-Setup.exe)
 
 Для первого перехода с 0.7 запустите установщик вручную. Закройте старую версию через трей.
 В дальнейшем внизу меню нажмите «Проверить», «Обновить», затем «Перезапуск».
 Модель VRM и доступ к облаку предоставляются пользователем отдельно.
 
-SHA-256 `aa061af293265ac450a5aa7294be1446297abe4a2f4168819973511fc20c51c0`
+SHA-256 `49e56d6e46bbec87a1a85ac7085837b9cc368e9eb4b07ff29dad2433d9c7dfc1`
